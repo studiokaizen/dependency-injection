@@ -1,0 +1,31 @@
+{
+    "name": "studiokaizen/dependency-injection",
+    "description": "A minimal PHP service container with singleton, factory, decorator, and protect support.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "dependency-injection",
+        "container",
+        "ioc",
+        "service-container",
+        "di"
+    ],
+    "homepage": "https://kaizendesignstudio.com",
+    "authors": [
+        {
+            "name": "Vinayak Anivase",
+            "email": "vinayak@kaizendesignstudio.com",
+            "homepage": "https://kaizendesignstudio.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zen\\DependencyInjection\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
